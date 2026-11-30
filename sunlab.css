@@ -87,6 +87,8 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
   .publication-page #layout-content { max-width:1000px; margin-left:auto; margin-right:auto; }
 }
 
+/* News page: standalone content column with no legacy sidebar/flex layout */
+body.news-page .news-content {
 /* Recent Talks and Software pages: standalone, responsive content layout */
 body.talks-page .main,
 body.software-page .main {
@@ -96,6 +98,7 @@ body.software-page .main {
   padding: 0;
   clear: both;
 }
+body.news-page #layout-content {
 body.talks-page #layout-content,
 body.software-page #layout-content {
   display: block;
@@ -106,6 +109,38 @@ body.software-page #layout-content {
   padding: 18px 0 10px;
   text-align: left;
 }
+body.news-page #toptitle { margin: 0 0 18px; }
+body.news-page #toptitle h1 { margin: 0; padding: 0 0 10px; }
+body.news-page ul.news-list {
+  display: block;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+body.news-page ul.news-list li {
+  display: grid;
+  grid-template-columns: 145px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--sun-line);
+  text-align: left;
+  line-height: 1.65;
+}
+body.news-page ul.news-list li:last-child { border-bottom: 0; }
+body.news-page ul.news-list time {
+  display: block;
+  color: var(--sun-muted);
+  font-size: 14px;
+  white-space: nowrap;
+}
+body.news-page ul.news-list span { display: block; min-width: 0; }
+@media (max-width: 760px) {
+  body.news-page .news-content { width: 92%; }
+  body.news-page ul.news-list li { grid-template-columns: 1fr; gap: 2px; padding: 10px 0; }
 body.talks-page #toptitle,
 body.software-page #toptitle { margin: 0 0 20px; }
 body.talks-page #toptitle h1,
