@@ -119,3 +119,21 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
     padding:10px 0;
   }
 }
+
+/* News page layout override: full-width content, no legacy sidebar column */
+.news-page .main > .flex { display:block; width:100%; }
+.news-page #layout-content {
+  display:block;
+  width:100%;
+  max-width:900px;
+  box-sizing:border-box;
+  margin:0 auto;
+  padding:26px 20px 10px;
+  text-align:left;
+}
+.news-page #layout-content #toptitle { display:block; width:100%; }
+.news-page #layout-content .news-list { display:block; width:100%; }
+.news-page #layout-content .news-list li { width:100%; box-sizing:border-box; }
+@media (max-width:760px) {
+  .news-page #layout-content { padding:16px 0 10px; }
+}
