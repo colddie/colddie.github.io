@@ -34,3 +34,24 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
  .sidebar .lx { margin-top:0; }
  #layout-content { padding-top:12px; }
 }
+
+/* Research page: clear, restrained section hierarchy */
+.research-intro {
+  padding: 16px 20px;
+  margin: 8px 0 28px;
+  background: #f5f8fb;
+  border-left: 3px solid var(--sun-blue);
+  border-radius: 3px;
+}
+.research-intro p { margin: 0 0 8px; }
+.research-intro p:last-child { margin-bottom: 0; }
+.research-area { margin: 28px 0; }
+.research-area h2 { margin-bottom: 10px; }
+.research-area p { margin: 8px 0; }
+.research-area .focus { color: var(--sun-muted); font-size: 14px; }
+.research-area .selected { font-size: 14px; }
+.research-area .selected strong { color: var(--sun-ink); }
+@media (max-width:760px) {
+  .research-intro { padding: 13px 15px; margin-bottom: 20px; }
+  .research-area { margin: 22px 0; }
+}
