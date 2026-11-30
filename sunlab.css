@@ -89,6 +89,9 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
 
 /* News page: standalone content column with no legacy sidebar/flex layout */
 body.news-page .news-content {
+/* Recent Talks and Software pages: standalone, responsive content layout */
+body.talks-page .main,
+body.software-page .main {
   width: min(900px, 92%);
   max-width: 900px;
   margin: 28px auto 0;
@@ -96,6 +99,8 @@ body.news-page .news-content {
   clear: both;
 }
 body.news-page #layout-content {
+body.talks-page #layout-content,
+body.software-page #layout-content {
   display: block;
   width: 100%;
   max-width: none;
@@ -136,4 +141,37 @@ body.news-page ul.news-list span { display: block; min-width: 0; }
 @media (max-width: 760px) {
   body.news-page .news-content { width: 92%; }
   body.news-page ul.news-list li { grid-template-columns: 1fr; gap: 2px; padding: 10px 0; }
+body.talks-page #toptitle,
+body.software-page #toptitle { margin: 0 0 20px; }
+body.talks-page #toptitle h1,
+body.software-page #toptitle h1 { margin: 0; padding: 0 0 10px; }
+body.talks-page .page-note { color:var(--sun-muted); margin-top:0; }
+body.software-page #layout-content > p { text-align:left; margin:0 0 18px; }
+body.software-page #layout-content h2 {
+  margin:24px 0 10px;
+  padding:0 0 8px;
+  border-bottom:1px solid var(--sun-line);
+}
+body.software-page ul.software-list {
+  display:block;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+body.software-page ul.software-list li {
+  display:block;
+  margin:0;
+  padding:14px 0;
+  border-bottom:1px solid var(--sun-line);
+  line-height:1.65;
+  text-align:left;
+}
+body.software-page ul.software-list li:last-child { border-bottom:0; }
+body.software-page ul.software-list li strong { font-size:16px; }
+body.software-page ul.software-list li p { margin:4px 0 0; text-align:left; }
+@media (max-width:760px) {
+  body.talks-page .main,
+  body.software-page .main { width:92%; margin-top:18px; }
+  body.talks-page #layout-content,
+  body.software-page #layout-content { padding-top:12px; }
 }
