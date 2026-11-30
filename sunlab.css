@@ -77,12 +77,12 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
 }
 
 /* Publication pages: remove unused sidebar space and improve citation readability */
-.sidebar:empty { display:none; }
-#layout-content { text-align:left; }
-#layout-content p { text-align:left; }
-#layout-content ul { padding-left:2.2em; }
-#layout-content ul li { padding:8px 0; line-height:1.7; }
-#layout-content ul li p { margin:0; }
+.publication-page .sidebar:empty { display:none; }
+.publication-page #layout-content { text-align:left; }
+.publication-page #layout-content p { text-align:left; }
+.publication-page #layout-content ul { padding-left:2.2em; }
+.publication-page #layout-content ul li { padding:8px 0; line-height:1.7; }
+.publication-page #layout-content ul li p { margin:0; }
 @media (min-width:761px) {
-  #layout-content { max-width:1000px; margin-left:auto; margin-right:auto; }
+  .publication-page #layout-content { max-width:1000px; margin-left:auto; margin-right:auto; }
 }
