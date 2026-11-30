@@ -1,44 +1,116 @@
-/* Small visual refresh for Sun Lab; keeps the existing jemdoc layout. */
-:root { --sun-blue:#24558a; --sun-ink:#263445; --sun-muted:#5c6b7a; --sun-line:#e4eaf0; }
-html { scroll-behavior:smooth; }
-body { color:var(--sun-ink); font-family:Arial,"Helvetica Neue",sans-serif; font-size:16px; line-height:1.65; }
-header { background:#fff; border-bottom:1px solid var(--sun-line); }
-header .main { align-items:center; }
-.main { max-width:1120px; width:92%; margin:0 auto; }
-header .log h1 { color:var(--sun-blue); border:0; margin:0; padding:14px 0; font-size:25px; }
-header .dh ul { display:flex; flex-wrap:wrap; gap:4px 18px; list-style:none; margin:0; padding:0; }
-header .dh li { margin:0; }
-header .dh a { color:#42566d; display:inline-block; padding:12px 0; font-size:14px; }
-header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-blue); }
-.main > .flex { gap:34px; align-items:flex-start; }
-.sidebar { flex:0 0 190px; padding-top:28px; }
-.sidebar img.k { width:150px; height:auto; border-radius:4px; }
-.sidebar .lx { margin-top:16px; color:var(--sun-muted); font-size:13px; }
-.sidebar .lx img { width:16px; height:16px; object-fit:contain; }
-#layout-content { flex:1; min-width:0; padding:26px 0 10px 0; }
-#layout-content h2, #layout-content h1 { color:var(--sun-blue); border-bottom:1px solid var(--sun-line); line-height:1.25; }
-#layout-content h2 { margin-top:1.5em; padding-bottom:8px; font-size:21px; }
-#layout-content p { line-height:1.7; margin-bottom:1em; }
-#layout-content a { color:var(--sun-blue); }
-#layout-content ul { line-height:1.8; }
-#footer { max-width:1120px; width:92%; margin:35px auto 0; border-top:1px solid var(--sun-line); color:#8793a0; }
-#footer-text { float:none; padding:12px 0; font-size:12px; }
-@media (max-width:760px) {
- .main { width:92%; }
- header .main { display:block; }
- header .dh ul { gap:0 14px; }
- header .dh a { padding:7px 0; }
- .main > .flex { display:block; }
- .sidebar { padding-top:18px; display:flex; gap:18px; align-items:flex-start; }
- .sidebar img.k { width:105px; }
- .sidebar .lx { margin-top:0; }
- #layout-content { padding-top:12px; }
+/* Sun Lab shared styles — clean, valid stylesheet */
+:root {
+  --sun-blue: #24558a;
+  --sun-ink: #263445;
+  --sun-muted: #5c6b7a;
+  --sun-line: #e4eaf0;
 }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--sun-ink);
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+header {
+  background: #fff;
+  border-bottom: 1px solid var(--sun-line);
+}
+header .main {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.main {
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+header .log { flex: 0 0 auto; }
+header .log h1 {
+  margin: 0;
+  padding: 14px 0;
+  border: 0;
+  color: var(--sun-blue);
+  font-size: 25px;
+  line-height: 1.3;
+}
+header .dh { min-width: 0; }
+header .dh ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+header .dh li { margin: 0; padding: 0; }
+header .dh a {
+  display: inline-block;
+  padding: 12px 0;
+  color: #42566d;
+  font-size: 14px;
+  text-decoration: none;
+}
+header .dh a:hover {
+  color: var(--sun-blue);
+  border-bottom: 2px solid var(--sun-blue);
+}
+.main > .flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 34px;
+}
+.sidebar {
+  flex: 0 0 190px;
+  padding-top: 28px;
+}
+.sidebar img.k {
+  width: 150px;
+  height: auto;
+  border-radius: 4px;
+}
+.sidebar .lx {
+  margin-top: 16px;
+  color: var(--sun-muted);
+  font-size: 13px;
+}
+.sidebar .lx img {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+#layout-content {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 26px 0 10px;
+}
+#layout-content h1,
+#layout-content h2 {
+  color: var(--sun-blue);
+  border-bottom: 1px solid var(--sun-line);
+  line-height: 1.25;
+}
+#layout-content h1 { margin: 0 0 20px; padding-bottom: 10px; }
+#layout-content h2 { margin: 1.5em 0 10px; padding-bottom: 8px; font-size: 21px; }
+#layout-content p { margin: 0 0 1em; line-height: 1.7; }
+#layout-content a { color: var(--sun-blue); }
+#layout-content ul { line-height: 1.8; }
+#footer {
+  width: 92%;
+  max-width: 1120px;
+  margin: 35px auto 0;
+  border-top: 1px solid var(--sun-line);
+  color: #8793a0;
+}
+#footer-text { float: none; padding: 12px 0; font-size: 12px; }
 
-/* Research page: clear, restrained section hierarchy */
+/* Home and Research */
 .research-intro {
-  padding: 16px 20px;
   margin: 8px 0 28px;
+  padding: 16px 20px;
   background: #f5f8fb;
   border-left: 3px solid var(--sun-blue);
   border-radius: 3px;
@@ -50,128 +122,148 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
 .research-area p { margin: 8px 0; }
 .research-area .focus { color: var(--sun-muted); font-size: 14px; }
 .research-area .selected { font-size: 14px; }
-.research-area .selected strong { color: var(--sun-ink); }
-@media (max-width:760px) {
-  .research-intro { padding: 13px 15px; margin-bottom: 20px; }
-  .research-area { margin: 22px 0; }
-}
-
-/* Homepage academic profile links and research positioning */
 .profile-links { margin: 14px 0 18px; font-size: 14px; }
 .profile-links a { font-weight: 600; text-decoration: none; }
 .profile-links a:hover { text-decoration: underline; }
 .profile-stat { color: var(--sun-muted); font-size: 14px; }
-
-/* Homepage news list: align dates and descriptions */
-#layout-content ul.latest-news { list-style:none; margin:0.5em 0 0.8em; padding:0; }
-#layout-content ul.latest-news li {
- display:grid; grid-template-columns:128px minmax(0,1fr); column-gap:14px;
- align-items:start; padding:8px 0; border-bottom:1px solid var(--sun-line); text-align:left;
-}
-#layout-content ul.latest-news li:last-child { border-bottom:0; }
-#layout-content ul.latest-news time { color:var(--sun-muted); font-size:14px; white-space:nowrap; }
-#layout-content ul.latest-news span { min-width:0; }
-@media (max-width:760px) {
- #layout-content ul.latest-news li { grid-template-columns:1fr; row-gap:2px; }
- #layout-content ul.latest-news time { font-size:13px; }
-}
-
-/* Publication pages: remove unused sidebar space and improve citation readability */
-.publication-page .sidebar:empty { display:none; }
-.publication-page #layout-content { text-align:left; }
-.publication-page #layout-content p { text-align:left; }
-.publication-page #layout-content ul { padding-left:2.2em; }
-.publication-page #layout-content ul li { padding:8px 0; line-height:1.7; }
-.publication-page #layout-content ul li p { margin:0; }
-@media (min-width:761px) {
-  .publication-page #layout-content { max-width:1000px; margin-left:auto; margin-right:auto; }
-}
-
-/* News page: standalone content column with no legacy sidebar/flex layout */
-body.news-page .news-content {
-/* Recent Talks and Software pages: standalone, responsive content layout */
-body.talks-page .main,
-body.software-page .main {
-  width: min(900px, 92%);
-  max-width: 900px;
-  margin: 28px auto 0;
+#layout-content ul.latest-news {
+  margin: 0.5em 0 0.8em;
   padding: 0;
-  clear: both;
+  list-style: none;
 }
-body.news-page #layout-content {
+#layout-content ul.latest-news li {
+  display: grid;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--sun-line);
+  text-align: left;
+}
+#layout-content ul.latest-news li:last-child { border-bottom: 0; }
+#layout-content ul.latest-news time { color: var(--sun-muted); font-size: 14px; white-space: nowrap; }
+
+/* Content pages share one centered column; no legacy empty sidebar */
+body.publication-page .main > .flex,
+body.news-page .main > .flex,
+body.talks-page .main > .flex,
+body.software-page .main > .flex,
+body.team-page .main > .flex {
+  display: block;
+}
+body.publication-page .sidebar,
+body.news-page .sidebar,
+body.talks-page .sidebar,
+body.software-page .sidebar,
+body.team-page .sidebar { display: none !important; }
+body.publication-page .main,
+body.news-page .main,
+body.talks-page .main,
+body.software-page .main,
+body.team-page .main {
+  width: 92%;
+  max-width: 960px;
+  margin: 28px auto 0;
+}
+body.publication-page #layout-content,
+body.news-page #layout-content,
 body.talks-page #layout-content,
-body.software-page #layout-content {
+body.software-page #layout-content,
+body.team-page #layout-content {
   display: block;
   width: 100%;
   max-width: none;
-  box-sizing: border-box;
   margin: 0;
   padding: 18px 0 10px;
   text-align: left;
 }
-body.news-page #toptitle { margin: 0 0 18px; }
-body.news-page #toptitle h1 { margin: 0; padding: 0 0 10px; }
+body.publication-page #layout-content ul {
+  padding-left: 2.2em;
+  list-style-type: decimal;
+}
+body.publication-page #layout-content ul li {
+  margin: 0;
+  padding: 8px 0;
+  line-height: 1.7;
+  text-align: left;
+}
+body.publication-page #layout-content ul li p { margin: 0; }
+
+/* News */
 body.news-page ul.news-list {
   display: block;
-  list-style: none;
   margin: 0;
   padding: 0;
+  list-style: none;
 }
 body.news-page ul.news-list li {
   display: grid;
   grid-template-columns: 145px minmax(0, 1fr);
   gap: 16px;
   align-items: start;
-  box-sizing: border-box;
   width: 100%;
   margin: 0;
   padding: 12px 0;
   border-bottom: 1px solid var(--sun-line);
-  text-align: left;
   line-height: 1.65;
+  text-align: left;
 }
 body.news-page ul.news-list li:last-child { border-bottom: 0; }
 body.news-page ul.news-list time {
-  display: block;
   color: var(--sun-muted);
   font-size: 14px;
   white-space: nowrap;
 }
-body.news-page ul.news-list span { display: block; min-width: 0; }
-@media (max-width: 760px) {
-  body.news-page .news-content { width: 92%; }
-  body.news-page ul.news-list li { grid-template-columns: 1fr; gap: 2px; padding: 10px 0; }
-body.talks-page #toptitle,
-body.software-page #toptitle { margin: 0 0 20px; }
-body.talks-page #toptitle h1,
-body.software-page #toptitle h1 { margin: 0; padding: 0 0 10px; }
-body.talks-page .page-note { color:var(--sun-muted); margin-top:0; }
-body.software-page #layout-content > p { text-align:left; margin:0 0 18px; }
+
+/* Recent Talks and Software */
+body.talks-page .page-note { color: var(--sun-muted); }
+body.software-page #layout-content > p { margin: 0 0 18px; }
 body.software-page #layout-content h2 {
-  margin:24px 0 10px;
-  padding:0 0 8px;
-  border-bottom:1px solid var(--sun-line);
+  margin: 24px 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--sun-line);
 }
 body.software-page ul.software-list {
-  display:block;
-  list-style:none;
-  margin:0;
-  padding:0;
+  display: block;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 body.software-page ul.software-list li {
-  display:block;
-  margin:0;
-  padding:14px 0;
-  border-bottom:1px solid var(--sun-line);
-  line-height:1.65;
-  text-align:left;
+  display: block;
+  margin: 0;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--sun-line);
+  line-height: 1.65;
+  text-align: left;
 }
-body.software-page ul.software-list li:last-child { border-bottom:0; }
-body.software-page ul.software-list li strong { font-size:16px; }
-body.software-page ul.software-list li p { margin:4px 0 0; text-align:left; }
-@media (max-width:760px) {
+body.software-page ul.software-list li:last-child { border-bottom: 0; }
+body.software-page ul.software-list li p { margin: 4px 0 0; }
+
+/* Team page */
+body.team-page #layout-content > ul { padding-left: 1.4em; }
+body.team-page #layout-content > ul > li { padding: 8px 0; }
+
+/* Responsive */
+@media (max-width: 760px) {
+  .main { width: 92%; }
+  header .main { display: block; }
+  header .dh ul { gap: 0 14px; }
+  header .dh a { padding: 7px 0; }
+  .main > .flex { display: block; }
+  .sidebar { padding-top: 18px; display: flex; gap: 18px; align-items: flex-start; }
+  .sidebar img.k { width: 105px; }
+  .sidebar .lx { margin-top: 0; }
+  #layout-content { padding-top: 12px; }
+  body.publication-page .main,
+  body.news-page .main,
   body.talks-page .main,
-  body.software-page .main { width:92%; margin-top:18px; }
-  body.talks-page #layout-content,
-  body.software-page #layout-content { padding-top:12px; }
+  body.software-page .main,
+  body.team-page .main { width: 92%; margin-top: 18px; }
+  body.news-page ul.news-list li,
+  #layout-content ul.latest-news li { grid-template-columns: 1fr; gap: 2px; }
+  body.news-page ul.news-list time,
+  #layout-content ul.latest-news time { font-size: 13px; }
+  .research-intro { padding: 13px 15px; margin-bottom: 20px; }
+  .research-area { margin: 22px 0; }
 }
