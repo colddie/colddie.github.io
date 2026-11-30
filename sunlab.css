@@ -55,3 +55,9 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
   .research-intro { padding: 13px 15px; margin-bottom: 20px; }
   .research-area { margin: 22px 0; }
 }
+
+/* Homepage academic profile links and research positioning */
+.profile-links { margin: 14px 0 18px; font-size: 14px; }
+.profile-links a { font-weight: 600; text-decoration: none; }
+.profile-links a:hover { text-decoration: underline; }
+.profile-stat { color: var(--sun-muted); font-size: 14px; }
