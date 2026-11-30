@@ -1,0 +1,36 @@
+/* Small visual refresh for Sun Lab; keeps the existing jemdoc layout. */
+:root { --sun-blue:#24558a; --sun-ink:#263445; --sun-muted:#5c6b7a; --sun-line:#e4eaf0; }
+html { scroll-behavior:smooth; }
+body { color:var(--sun-ink); font-family:Arial,"Helvetica Neue",sans-serif; font-size:16px; line-height:1.65; }
+header { background:#fff; border-bottom:1px solid var(--sun-line); }
+header .main { align-items:center; }
+.main { max-width:1120px; width:92%; margin:0 auto; }
+header .log h1 { color:var(--sun-blue); border:0; margin:0; padding:14px 0; font-size:25px; }
+header .dh ul { display:flex; flex-wrap:wrap; gap:4px 18px; list-style:none; margin:0; padding:0; }
+header .dh li { margin:0; }
+header .dh a { color:#42566d; display:inline-block; padding:12px 0; font-size:14px; }
+header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-blue); }
+.main > .flex { gap:34px; align-items:flex-start; }
+.sidebar { flex:0 0 190px; padding-top:28px; }
+.sidebar img.k { width:150px; height:auto; border-radius:4px; }
+.sidebar .lx { margin-top:16px; color:var(--sun-muted); font-size:13px; }
+.sidebar .lx img { width:16px; height:16px; object-fit:contain; }
+#layout-content { flex:1; min-width:0; padding:26px 0 10px 0; }
+#layout-content h2, #layout-content h1 { color:var(--sun-blue); border-bottom:1px solid var(--sun-line); line-height:1.25; }
+#layout-content h2 { margin-top:1.5em; padding-bottom:8px; font-size:21px; }
+#layout-content p { line-height:1.7; margin-bottom:1em; }
+#layout-content a { color:var(--sun-blue); }
+#layout-content ul { line-height:1.8; }
+#footer { max-width:1120px; width:92%; margin:35px auto 0; border-top:1px solid var(--sun-line); color:#8793a0; }
+#footer-text { float:none; padding:12px 0; font-size:12px; }
+@media (max-width:760px) {
+ .main { width:92%; }
+ header .main { display:block; }
+ header .dh ul { gap:0 14px; }
+ header .dh a { padding:7px 0; }
+ .main > .flex { display:block; }
+ .sidebar { padding-top:18px; display:flex; gap:18px; align-items:flex-start; }
+ .sidebar img.k { width:105px; }
+ .sidebar .lx { margin-top:0; }
+ #layout-content { padding-top:12px; }
+}
