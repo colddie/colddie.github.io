@@ -61,3 +61,17 @@ header .dh a:hover { color:var(--sun-blue); border-bottom:2px solid var(--sun-bl
 .profile-links a { font-weight: 600; text-decoration: none; }
 .profile-links a:hover { text-decoration: underline; }
 .profile-stat { color: var(--sun-muted); font-size: 14px; }
+
+/* Homepage news list: align dates and descriptions */
+#layout-content ul.latest-news { list-style:none; margin:0.5em 0 0.8em; padding:0; }
+#layout-content ul.latest-news li {
+ display:grid; grid-template-columns:128px minmax(0,1fr); column-gap:14px;
+ align-items:start; padding:8px 0; border-bottom:1px solid var(--sun-line); text-align:left;
+}
+#layout-content ul.latest-news li:last-child { border-bottom:0; }
+#layout-content ul.latest-news time { color:var(--sun-muted); font-size:14px; white-space:nowrap; }
+#layout-content ul.latest-news span { min-width:0; }
+@media (max-width:760px) {
+ #layout-content ul.latest-news li { grid-template-columns:1fr; row-gap:2px; }
+ #layout-content ul.latest-news time { font-size:13px; }
+}
